@@ -22,6 +22,6 @@ This is the screen that shows up when you have destroyed your opponent and have 
 
 This is the screen that shows the highscores for the game. If you are elite enough, you too can show off to your waifus your amazing skills
 
-![Credits](http://www.vgmpf.com/Wiki/images/3/3c/Battleship_-_GG_-_Credits.PNG)
+![Credits](https://openanthropology.files.wordpress.com/2013/01/battleshipcredits.jpg)
 
 These are the people who made the game. Why did they do it? Who knows...
