@@ -1,4 +1,4 @@
-1. **### TileView**: The values that are visible for a given tile.
+1. **TileView**: The values that are visible for a given tile.
 2. **Tile**: Tile knows its position and if it has been shot before
 3. **ShipName**: Name of all the ships in the game 
 4. **Ship**: A Ship has all the details about itself. For example the ship name, size, number of hits taken and the   location. It's able to add tiles, remove, and hits taken and if it’s deployed and destroyed. 
