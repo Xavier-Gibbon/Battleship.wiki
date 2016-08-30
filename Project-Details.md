@@ -1,2 +1,1 @@
-* Get battleship and make it work.
-* Convert the code from VB to C#
+The project is about converting the VB code for a battleship game to C#. The project is also about fixing bugs in the current game and adding new features to it.
