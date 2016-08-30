@@ -1,2 +1,19 @@
-* Sound
+Sound
 * SwinGameStart.wav
+Images
+* fdFile.png
+* fdFolder.png
+* FileDialog_Active.png
+* FileDialog_Background.png
+* FileDialog_Inactive.png
+* FileDialog_Scroll.png
+* FileDialog_ScrollSmall.png
+* Swinburne.jpg
+* SwinGameAni.png
+Fonts
+* arial.ttf
+* maven_pro_regular.ttf
+bundles
+* FileDialog.txt
+Animations
+* Startup.txt
