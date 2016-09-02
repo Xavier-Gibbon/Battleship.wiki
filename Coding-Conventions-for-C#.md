@@ -4,9 +4,9 @@
 * End comment text with a period.
 * Insert one space between the comment delimiter (//) and the comment text, as shown in the following example.
 
-Tabs & Indenting
+## Tabs & Indenting
 Tab characters (\0x09) should not be used in the code. All indentation should be done with 4 space characters.
 
-Bracing
+## Bracing
 Open braces should always be at the beginning of the line after the statement that begins the block. Contents of the     brace should be indented by 4 spaces.
 
