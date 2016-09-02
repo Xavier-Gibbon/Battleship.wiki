@@ -1,3 +1,8 @@
+## Naming Conventions
+* PascalCase for public member variables (string MyName = "James")
+* camelCase for local variables (string myName = "James")
+* _leadingUnderscore for private member variables (string _myName = "James")
+
 ## Commenting Conventions
 * Place the comment on a separate line, not at the end of a line of code.
 * Begin comment text with an uppercase letter.
