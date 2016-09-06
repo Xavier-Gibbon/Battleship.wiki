@@ -8,7 +8,7 @@ Human player grid change handelers have not been fully implemented
 
 Screen clearing not fully implimented in MenuController
 
-DrawCustom field in UtilityFunctions Rectangle draw missing
+Player grid missing blue rectangle representing water
 
 AIEasyPlayer Missing
 
