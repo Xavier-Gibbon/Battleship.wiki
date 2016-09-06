@@ -11,3 +11,5 @@ Screen clearing not fully implimented in MenuController
 DrawCustom field in UtilityFunctions Rectangle draw missing
 
 AIEasyPlayer Missing
+
+Highscores do not save
