@@ -12,4 +12,4 @@ Player grid missing blue rectangle representing water
 
 AIEasyPlayer Missing
 
-Highscores do not save
+Highscores do not save.
