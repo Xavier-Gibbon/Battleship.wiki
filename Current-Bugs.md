@@ -6,10 +6,10 @@
 
 * Human player grid change handlers have not been fully implemented 
 
-Screen clearing not fully implemented in MenuController
+* Screen clearing not fully implemented in MenuController
 
-Player grid missing blue rectangle representing water
+* Player grid missing blue rectangle representing water
 
-AIEasyPlayer Missing
+* AIEasyPlayer Missing
 
-High scores do not save.
+* High scores do not save.
