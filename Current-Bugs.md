@@ -1,15 +1,15 @@
-Unable to select difficulties other than hard
+* Unable to select difficulty, always set to hard
 
-Placement of ships does not line up correctly
+* Placement of ships does not line up correctly
 
-Drawing of Up/Down Right/Left buttons is incomplete
+* Drawing of Up/Down Right/Left buttons is incomplete
 
-Human player grid change handelers have not been fully implemented 
+* Human player grid change handlers have not been fully implemented 
 
-Screen clearing not fully implimented in MenuController
+Screen clearing not fully implemented in MenuController
 
 Player grid missing blue rectangle representing water
 
 AIEasyPlayer Missing
 
-Highscores do not save.
+High scores do not save.
