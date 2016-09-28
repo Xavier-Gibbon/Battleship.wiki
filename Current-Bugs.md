@@ -10,6 +10,6 @@
 
 * Player grid missing blue rectangle representing water
 
-* AIEasyPlayer Missing
+* AIEasyPlayer Missing.
 
 * High scores do not save.
